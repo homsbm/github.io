@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>교육공무원 정년 계산기</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <div class="calculator-card">
+            <div class="header">
+                <h1 class="title">교육공무원 정년 계산기</h1>
+                <p class="subtitle">만 62세 정년일을 확인해보세요</p>
+            </div>
+            
+            <div class="input-section">
+                <label for="birthdate" class="input-label">생년월일을 선택하세요</label>
+                <input type="date" id="birthdate" class="date-input" max="">
+                <div class="input-decoration"></div>
+            </div>
+            
+            <div class="result-section" id="resultSection" style="display: none;">
+                <div class="result-card">
+                    <h2 class="result-title">정년까지 남은 기간</h2>
+                    <div class="time-display">
+                        <div class="time-unit">
+                            <span class="time-number" id="yearsLeft">0</span>
+                            <span class="time-label">년</span>
+                        </div>
+                        <div class="time-unit">
+                            <span class="time-number" id="monthsLeft">0</span>
+                            <span class="time-label">개월</span>
+                        </div>
+                    </div>
+                    <div class="retirement-date">
+                        <p class="retirement-text">정년일: <span id="retirementDate"></span></p>
+                    </div>
+                </div>
+                
+                <div class="progress-container">
+                    <div class="progress-bar">
+                        <div class="progress-fill" id="progressFill"></div>
+                    </div>
+                    <p class="progress-text">경력 진행률: <span id="progressPercent">0</span>%</p>
+                </div>
+            </div>
+            
+            <div class="info-box">
+                <p class="info-text">교육공무원의 정년은 만 62세입니다</p>
+            </div>
+        </div>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>
+
